@@ -1,6 +1,65 @@
 ## Cập nhật giao diện
 
-Copy themes/default/modules/organs/detaiper.tpl qua giao diện của bạn và kiểm tra CSS lại bởi có nhiều thay đổi
+Copy themes/default/modules/organs/detaiper.tpl qua giao diện của bạn và kiểm tra CSS lại bởi có nhiều thay đổi.   
+CSS bổ sung đoạn:
+```css
+.d-flex {
+    display: flex;
+}
+
+.d-flex .flex-avatar {
+    flex-grow: 0.5;
+}
+
+.d-flex .flex-des {
+    flex-grow: 1;
+}
+
+.font-size-h2 {
+    text-transform: uppercase;
+    font-size: 20px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.font-size-h2 span {
+    border-bottom: 3px solid #333;
+}
+
+.flex-des p{
+   margin-bottom: 5px;
+}
+
+.d-grid {
+    display: grid;
+    padding-left: 0px;
+    grid-template-columns: 1fr 1fr;
+}
+
+ul.d-grid > li{
+    margin-bottom: 5px;
+}
+
+.text-break {
+    word-break: break-word;
+}
+
+.flex-avatar .img-thumbnail {
+    background-color: transparent !important;
+}
+
+@media (max-width: 549.98px) {
+    .flex-dir {
+        flex-direction: column;
+    }
+    .flex-des h2{
+        display: block !important;
+    }
+    .d-grid {
+        grid-template-columns: 1fr;
+    }
+}
+```
 
 ## Sửa theme.php
 
